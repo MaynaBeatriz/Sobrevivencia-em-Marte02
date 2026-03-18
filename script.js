@@ -1,4 +1,4 @@
-alert("oii");
+alert("olá Mayna Beatriz");
 let pessoas = Number(prompt("Inspira a quantidade de pessoas em marte:"));
 const consumoDiario = 15; // litros por pessoa.
 
@@ -7,3 +7,5 @@ let consumoTotaBase = pessoas * consumoDiario;
 let diasRestantes = oxigenio / consumoTotaBase;
 
 alert(`Relatório de Marte: Restam ${diasRestantes.toFixed(0)} dias de oxigênio!!`);
+
+alert("oii");
